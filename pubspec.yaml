@@ -5,20 +5,20 @@ repository: https://github.com/inveker/web3dart_builders
 homepage: https://github.com/inveker/web3dart_builders
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: ^3.0.0
 
 dependencies:
-  build: ^2.5.4
-  code_builder: ^4.10.1
+  build: '>=2.5.4 <4.0.0'
   built_collection: ^5.1.1
+  code_builder: ^4.10.1
+  dart_style: '>=2.3.8 <4.0.0'
   path: ^1.9.1
-  dart_style: ^2.2.4
   wallet: ^0.0.17
   web3dart: ^3.0.1
 
 dev_dependencies:
-  lints: ^2.1.1
+  lints: any
   test: ^1.26.2
-  build_runner: ^2.5.4
   build_config: ^1.1.2
   build_test: ^3.2.1
+  build_runner: ^2.5.4
