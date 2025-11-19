@@ -11,9 +11,10 @@ dependencies:
   build: '>=2.5.4 <4.0.0'
   built_collection: ^5.1.1
   code_builder: ^4.10.1
+  convert: ^3.1.1
   dart_style: '>=2.3.8 <4.0.0'
   path: ^1.9.1
-  wallet: ^0.0.17
+  wallet: ^0.0.13
   web3dart: ^3.0.1
 
 dev_dependencies:
